@@ -1,0 +1,12 @@
+{
+  "name": "anonymous-message-board",
+  "version": "1.0.0",
+  "description": "简单的匿名留言板",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
